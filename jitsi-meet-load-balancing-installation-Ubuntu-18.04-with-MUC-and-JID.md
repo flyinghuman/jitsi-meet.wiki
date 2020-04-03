@@ -45,7 +45,7 @@ ufw reload
 ```
 - install jitsi-videobridge on the new videobridge-server JVB
 ```
-apt -y install jitsi-videobridge
+apt -y install jitsi-videobridge2
 ```
 > enter the DNS Name from your jitsi-meet server (JMS) during installation on the JVB
 - look into the file `/etc/jitsi/videobridge/config` on JVB; it should like:
@@ -89,7 +89,7 @@ org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true
 - the file on the JMS-Server should look nearly the same, only with a other MUC_NICKNAME (keep it from installation, it is fine).
 - restart the videobridge-service on JVB and you should be good to go!
 ```
-/etc/init.d/jitsi-videobridge restart
+/etc/init.d/jitsi-videobridge2 restart
 ```
 - look into the logs if all is fine. The logs are located under:
 ```
