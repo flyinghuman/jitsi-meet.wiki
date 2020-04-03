@@ -13,6 +13,7 @@ I assume that you have already a running jitsi-meet Server (Quick Install Guide,
 Definitions:
 -------------
 JMS - Your Jeets-Meet Server installed like in the Quick-Install Guide, see above.
+
 JVB - the additional Jitsi Videobridge Server we are going to install now
 
 ### Here are the steps to get it to work on a fresh installed Ubuntu 18.04:
