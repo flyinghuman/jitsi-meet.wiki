@@ -6,6 +6,7 @@ apt update
 apt upgrade
 ```
 ### Check Firewall
+```
 ufw status
 ufw allow 80/tcp
 ufw allow 443/tcp
