@@ -94,7 +94,7 @@ org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true
 - look into the logs if all is fine. The logs are located under:
 ```
 JVB: /var/log/jitsi/jvb.log
-JMS: /var/log/jitsi/jvb.log and most important: less /var/log/jitsi/jicofo.log
+JMS: /var/log/jitsi/jvb.log and most important: /var/log/jitsi/jicofo.log
 ```
 - in jicofo-log you should see the connecting bridges:
 ```
