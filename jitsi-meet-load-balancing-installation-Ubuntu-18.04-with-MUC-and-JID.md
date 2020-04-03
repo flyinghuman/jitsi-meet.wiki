@@ -103,7 +103,7 @@ brewery@internal.auth.<your jitsi-domain>/<your JVB NICKNAME like jvb2>
 Jicofo INFORMATION: [30] org.jitsi.jicofo.bridge.BridgeSelector.log() Added videobridge: jvbbrewery@internal.auth.<your jitsi-domain>/<your JVB NICKNAME like jvb2> v: null
 ```
 # Test
-- To simply test the installation, shutdown the videobridge on JMS Server and check if you still can connect to JitsiMeet and do a videomeeting:
+- To simply test the installation, shutdown the videobridge on JMS Server and check if you still can connect to JitsiMeet and do a videomeeting. The Jicofo Service will automatically use a available server.
 ```
 /etc/init.d/jitsi-videobridge2 stop
 ```
